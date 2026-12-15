@@ -11,7 +11,7 @@ the app and the vendor support portal `support.wowwee.com` are discontinued)
 **CVSS 3.1**: `AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H` = 8.1 (High)
 **Status**: vendor notified (press@wowwee.com, 2026-12-15 — no product security
 contact is published); CVE requested via VulDB CNA — pending
-**Reporter**: <YOUR NAME / HANDLE>
+**Reporter**: [XueDugu](https://github.com/XueDugu)
 
 ## Vulnerability
 
