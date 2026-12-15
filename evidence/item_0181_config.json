@@ -1,0 +1,75 @@
+[
+ {
+  "uid": "item_0181",
+  "bin_path": "fw/wowwee_chip.bin",
+  "base": "0x1c000",
+  "cpu": "cortex_m0",
+  "caller": "0x2ea04",
+  "sink": "0x2ee4c",
+  "sink_kind": "memcpy",
+  "cap": 1024,
+  "watch_size": 512,
+  "bufs": [
+   {
+    "name": "qidx",
+    "addr": "0x200031CC",
+    "size": 8,
+    "fields": [
+     [
+      0,
+      4,
+      0
+     ],
+     [
+      4,
+      4,
+      1
+     ]
+    ]
+   },
+   {
+    "name": "imgidx",
+    "addr": "0x20003178",
+    "size": 2,
+    "fields": [
+     [
+      0,
+      1,
+      0
+     ]
+    ]
+   },
+   {
+    "name": "opcode",
+    "addr": "0x200058C2",
+    "size": 2,
+    "fields": [
+     [
+      0,
+      2,
+      769
+     ]
+    ]
+   },
+   {
+    "name": "slot0",
+    "addr": "0x200059A0",
+    "size": 24,
+    "fields": [
+     [
+      0,
+      2,
+      769
+     ],
+     [
+      2,
+      2,
+      0
+     ]
+    ]
+   }
+  ],
+  "args": [],
+  "out": "runs/item_0181.json"
+ }
+]
